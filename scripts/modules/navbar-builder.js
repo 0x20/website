@@ -2,6 +2,7 @@ export { createNavbar };
 
 const pages = {
     "Home": "index.html",
+    "Newline": "https://newline.gent/",
     "Events": "events.html",
     "Visiting / Contact": "contact.html",
 };
